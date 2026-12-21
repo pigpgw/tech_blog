@@ -5,7 +5,7 @@ title: "업로드 버튼을 누르면 엑셀은 어디서 읽혀야 할까"
 description: "82만 행 엑셀 업로드를 브라우저 메인 스레드, Web Worker, 네트워크, Spring 서버 순서로 따라가며 각 단계에서 어떤 스레드와 메모리가 쓰이는지 측정했습니다. 이벤트 루프, V8 힙, JVM 힙과 OOM, xlsx 구조와 스트리밍 파싱, 압축 폭탄 방어까지 정리합니다."
 publishedAt: "2026-12-22"
 categoryId: "backend/file-processing"
-draft: true
+draft: false
 ---
 
 ## 핵심
