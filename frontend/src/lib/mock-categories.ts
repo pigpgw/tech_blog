@@ -30,6 +30,20 @@ export const mockCategories = [
     order: 1,
   },
   {
+    id: "backend",
+    name: "Backend",
+    slug: "backend",
+    parentId: null,
+    order: 3,
+  },
+  {
+    id: "backend/file-processing",
+    name: "File Processing",
+    slug: "file-processing",
+    parentId: "backend",
+    order: 1,
+  },
+  {
     id: "category",
     name: "Category",
     slug: "category",
