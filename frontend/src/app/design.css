@@ -1083,6 +1083,117 @@ a {
 .sort-bar.active {
   background: #7395ff;
 }
+.lab-parsing {
+  margin-top: 64px;
+  border-top: 1px solid var(--line);
+  padding-top: 30px;
+  font-size: 13px;
+}
+.lab-parsing h2 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  margin: 10px 0;
+}
+.lab-parsing > p:not(.eyebrow) {
+  max-width: 640px;
+  line-height: 1.9;
+  color: var(--text-muted);
+}
+.parsing-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 27px;
+  margin: 24px 0 16px;
+}
+.parsing-controls,
+.parsing-controls fieldset {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+.parsing-controls legend {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.parsing-controls fieldset label {
+  display: flex;
+  gap: 9px;
+}
+.parsing-controls select {
+  border: 1px solid var(--line);
+  padding: 7px 9px;
+  margin-left: 8px;
+}
+.parsing-run {
+  padding: 11px 18px;
+  background: var(--brand);
+  color: #ffffff;
+  font-weight: 600;
+}
+.parsing-run:disabled {
+  opacity: 0.6;
+}
+.parsing-screen {
+  display: grid;
+  gap: 14px;
+  align-content: center;
+  justify-items: center;
+  position: relative;
+  min-height: 200px;
+  padding: 22px;
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+}
+.parsing-track {
+  position: relative;
+  width: calc(100% - 28px);
+  max-width: 252px;
+  height: 28px;
+}
+.parsing-track span {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  margin-left: -14px;
+  border-radius: 50%;
+  background: var(--brand);
+}
+.parsing-screen progress {
+  appearance: none;
+  height: 10px;
+  border: 0;
+  background: var(--line);
+  width: 100%;
+  max-width: 280px;
+}
+.parsing-screen progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.parsing-screen progress::-webkit-progress-value {
+  background: var(--brand);
+}
+.parsing-screen progress::-moz-progress-bar {
+  background: var(--brand);
+}
+.parsing-table {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+.parsing-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.parsing-table :is(th, td) {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 12px 10px 0;
+  text-align: left;
+  white-space: nowrap;
+}
+.parsing-table th {
+  white-space: normal;
+  word-break: keep-all;
+}
 .lab-note {
   display: grid;
   grid-template-columns: 1fr 1fr;

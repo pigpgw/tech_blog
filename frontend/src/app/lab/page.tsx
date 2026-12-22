@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Experiments } from "@/components/lab/Experiments";
+import { ParsingExperiment } from "@/components/lab/ParsingExperiment";
 export const metadata: Metadata = {
   title: "실험실",
   description:
-    "색상, 타이포그래피와 알고리즘을 직접 조작하며 탐구하는 작은 실험실",
+    "색상, 타이포그래피, 알고리즘과 대용량 데이터 처리를 직접 조작하며 탐구하는 작은 실험실",
 };
 export default function LabPage() {
   return (
@@ -14,8 +15,8 @@ export default function LabPage() {
           <h1 className="page-title serif">
             Small <em>experiments.</em>
           </h1>
-          <span className="page-number" aria-label="실험 3개">
-            03
+          <span className="page-number" aria-label="실험 4개">
+            04
           </span>
         </div>
         <p className="page-description">
@@ -32,6 +33,7 @@ export default function LabPage() {
         </span>
       </div>
       <Experiments />
+      <ParsingExperiment />
       <section className="lab-note">
         <h2>Room for the unexpected.</h2>
         <p>
